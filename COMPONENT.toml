@@ -6,3 +6,9 @@ tier = 2
 owner = "SigmaOS Team"
 purpose = "Polkit-compatible capability and privilege policy management"
 dependencies = ["SigmaOS-security"]
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-polkit"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-polkit. Repo archived (reversible via unarchive)."
