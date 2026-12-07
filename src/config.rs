@@ -1,5 +1,5 @@
-use serde::{Deserialize, Serialize};
 use crate::error::{ComponentError, Result};
+use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -21,7 +21,9 @@ impl Default for Config {
 impl Config {
     pub fn validate(&self) -> Result<()> {
         if self.log_level.is_empty() {
-            return Err(ComponentError::Config("log_level cannot be empty".to_string()));
+            return Err(ComponentError::Config(
+                "log_level cannot be empty".to_string(),
+            ));
         }
         Ok(())
     }
