@@ -1,6 +1,6 @@
 ---
 name: sigmaos-policy-maintenance
-description: Maintain SigmaOS-policy (system): Maintain SigmaOS-policy implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-policy (system): Maintain SigmaOS-policy implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-policy Maintenance & Parity Skill
