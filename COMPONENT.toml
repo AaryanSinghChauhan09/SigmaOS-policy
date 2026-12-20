@@ -1,5 +1,6 @@
 [component]
 name = "SigmaOS-policy"
+description = "Polkit-compatible capability and privilege policy management"
 version = "0.1.0"
 maturity = "alpha"
 tier = 2
