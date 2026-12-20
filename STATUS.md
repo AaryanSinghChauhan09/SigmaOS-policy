@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Polkit-compatible capability and privilege policy management.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-policy` · Version `0.1.0` · Kind `meta_concept` · Category `Documentation`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
