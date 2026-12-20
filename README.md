@@ -1,6 +1,6 @@
 # SigmaOS-policy
 
-GitHub description is a placeholder; component scope remains unclassified.
+policy rule evaluation CLI.
 
 - **Category:** Documentation
 - **Engine:** meta_concept
