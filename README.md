@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 6 source file(s), ~341 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-polkit`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-polkit. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
