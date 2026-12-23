@@ -4,7 +4,6 @@ description = "Polkit-compatible capability and privilege policy management"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
-maturity = "alpha"
 tier = 2
 owner = "SigmaOS Team"
 purpose = "Polkit-compatible capability and privilege policy management"
